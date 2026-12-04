@@ -20,7 +20,7 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.0.0
 Depends:
-    R (>= 4.1)
+    R (>= 4.2)
 Imports:
     cli (>= 3.6.0),
     generics,

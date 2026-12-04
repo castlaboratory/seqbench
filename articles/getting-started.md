@@ -121,7 +121,7 @@ comparison_report(state)
 #> 0.06; confidence sequence [0.02004, 0.09477] at alpha = 0.05, margin = 0.02
 #> betting
 #> 206 instances, 206 evaluations, cost 206
-#> seqbench 0.1.0, R version 4.6.1 (2026-06-24)
+#> seqbench 0.1.0, R version 4.6.2 (2026-10-29)
 #> Assumptions:
 #> 
 #> • A1: instances are i.i.d. draws from the population P

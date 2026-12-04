@@ -45,7 +45,7 @@ comparison_report(state)
 #> NA; confidence sequence [-1, 1] at alpha = 0.05, margin = 0.02
 #> betting
 #> 0 instances, 0 evaluations, cost 0
-#> seqbench 0.1.0, R version 4.6.1 (2026-06-24)
+#> seqbench 0.1.0, R version 4.6.2 (2026-10-29)
 #> Assumptions:
 #> • A1: instances are i.i.d. draws from the population P
 #> • A2: the number of seeds per instance is fixed before its losses are observed

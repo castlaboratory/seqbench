@@ -2,6 +2,8 @@
 
 ## seqbench 0.1.0
 
+CRAN release: 2026-10-08
+
 First CRAN release. Development history (0.0.0.9000 to 0.0.0.9002) is
 kept below.
 

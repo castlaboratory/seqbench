@@ -1,5 +1,10 @@
 # Changelog
 
+## seqbench 0.1.1
+
+- The package now requires R \>= 4.2, because ‘ggplot2’ (\>= 4.0.0), a
+  hard dependency, needs ‘S7’, which does.
+
 ## seqbench 0.1.0
 
 CRAN release: 2026-10-08

@@ -17,13 +17,13 @@ Source:
 [`inst/CITATION`](https://github.com/castlaboratory/seqbench/blob/main/inst/CITATION)
 
 Leite, A., Ospina, R., & Ferraz, C. (2026). seqbench: Anytime-Valid
-Sequential Benchmarking of Algorithms. R package version 0.1.0.
+Sequential Benchmarking of Algorithms. R package version 0.1.1.
 https://github.com/castlaboratory/seqbench
 
     @Manual{,
       title = {seqbench: Anytime-Valid Sequential Benchmarking of Algorithms},
       author = {André Leite and Raydonal Ospina and Cristiano Ferraz},
       year = {2026},
-      note = {R package version 0.1.0},
+      note = {R package version 0.1.1},
       url = {https://github.com/castlaboratory/seqbench},
     }
